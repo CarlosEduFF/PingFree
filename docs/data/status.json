@@ -1,21 +1,16 @@
 {
-  "generated_at": "2026-12-08T08:39:07+00:00",
+  "generated_at": "2026-12-08T20:52:47+00:00",
   "services": [
     {
       "name": "MyFamilySafe",
       "url": "https://myfamilysafe.onrender.com/health",
       "ok": true,
       "code": 200,
-      "ms": 26352,
+      "ms": 31306,
       "error": null,
-      "checked_at": "2026-12-08T08:39:07+00:00",
+      "checked_at": "2026-12-08T20:52:47+00:00",
       "uptime": 97.92,
       "history": [
-        {
-          "t": "2026-10-27T12:03:21+00:00",
-          "ok": true,
-          "ms": 31509
-        },
         {
           "t": "2026-10-27T17:56:45+00:00",
           "ok": true,
@@ -730,24 +725,24 @@
           "t": "2026-12-08T08:39:07+00:00",
           "ok": true,
           "ms": 26352
+        },
+        {
+          "t": "2026-12-08T20:52:47+00:00",
+          "ok": true,
+          "ms": 31306
         }
       ]
     },
     {
       "name": "CatScrappy",
       "url": "https://catscrappy.onrender.com/healthz",
-      "ok": true,
-      "code": 200,
-      "ms": 26177,
-      "error": null,
-      "checked_at": "2026-12-08T08:39:07+00:00",
-      "uptime": 97.22,
+      "ok": false,
+      "code": null,
+      "ms": 60076,
+      "error": "TimeoutError",
+      "checked_at": "2026-12-08T20:52:47+00:00",
+      "uptime": 96.53,
       "history": [
-        {
-          "t": "2026-10-27T12:03:21+00:00",
-          "ok": true,
-          "ms": 42332
-        },
         {
           "t": "2026-10-27T17:56:45+00:00",
           "ok": true,
@@ -1462,6 +1457,11 @@
           "t": "2026-12-08T08:39:07+00:00",
           "ok": true,
           "ms": 26177
+        },
+        {
+          "t": "2026-12-08T20:52:47+00:00",
+          "ok": false,
+          "ms": 60076
         }
       ]
     },
@@ -1470,16 +1470,11 @@
       "url": "https://li-visionv3.onrender.com/healthz",
       "ok": false,
       "code": 404,
-      "ms": 140,
+      "ms": 136,
       "error": "HTTP 404",
-      "checked_at": "2026-12-08T08:39:07+00:00",
+      "checked_at": "2026-12-08T20:52:47+00:00",
       "uptime": 29.86,
       "history": [
-        {
-          "t": "2026-10-27T12:03:21+00:00",
-          "ok": false,
-          "ms": 60119
-        },
         {
           "t": "2026-10-27T17:56:45+00:00",
           "ok": false,
@@ -2194,6 +2189,11 @@
           "t": "2026-12-08T08:39:07+00:00",
           "ok": false,
           "ms": 140
+        },
+        {
+          "t": "2026-12-08T20:52:47+00:00",
+          "ok": false,
+          "ms": 136
         }
       ]
     },
@@ -2202,10 +2202,10 @@
       "url": "https://li-vision-api.onrender.com/healthz",
       "ok": true,
       "code": 200,
-      "ms": 132,
+      "ms": 189,
       "error": null,
-      "checked_at": "2026-12-08T08:39:07+00:00",
-      "uptime": 69.57,
+      "checked_at": "2026-12-08T20:52:47+00:00",
+      "uptime": 69.78,
       "history": [
         {
           "t": "2026-10-28T14:28:51+00:00",
@@ -2896,6 +2896,11 @@
           "t": "2026-12-08T08:39:07+00:00",
           "ok": true,
           "ms": 132
+        },
+        {
+          "t": "2026-12-08T20:52:47+00:00",
+          "ok": true,
+          "ms": 189
         }
       ]
     }
